@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.under-line {
+    border-bottom: 2px solid transparent;
+}
+
+.under-line:hover {
+    text-decoration: underline;
+}
+
+.navbar {
+    height: 55px;
+    width: auto;
+    background-color: #ffffff;
+    font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    padding-left: 74px;
+    padding-right: 74px;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.navbar-all {
+    display: flex;
+    align-items: center;
+    color: #262626;
+}
+
+.logo {
+    display: flex;
+}
+
+.logo-1 {
+
+    width: 108px;
+    height: 23px;
+}
+
+.nav-line {
+    border-left: 2px solid black;
+    height: 23px;
+    margin-left: 22px;
+    margin-right: 22px;
+}
+
+.logo-2 {
+    width: 75px;
+    height: 23px;
+}
+
+.nav-items {
+    margin-left: 10px;
+    display: flex;
+
+}
+
+.items {
+    padding: 16px 16px 16px 12px;
+}
+
+.nav-acc {
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+
+.nav-acc-profile {
+    height: 32px;
+    width: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.hero-section {
+
+    background-image: url('https://cms-assets.xboxservices.com/assets/2d/f9/2df916b7-04e0-4143-98c9-65ff6222510b.jpg?n=207529369_Page-Hero-1084_1920x720.jpg');
+    background-size: cover;
+    height: 560px;
+    width: auto;
+    padding: 0 74px 0 74px;
+    display: flex;
+    align-items: center;
+
+}
+
+.hero-msg {
+    /* border: 1px solid white; */
+    width: 52%;
+    /* height: 100%; */
+    color: white;
+    align-items: center;
+    margin-top: 70px;
+    margin-bottom: 70px;
+
+}
+
+.hero-text {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    justify-items: center;
+}
+
+.hero-ftext {
+    border: 1px solid transparent;
+    background-color: #ffd800;
+    color: black;
+    font-size: 13px;
+    letter-spacing: .07em;
+    padding: 5px 7px 5px 7px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 124px;
+
+}
+
+.hero-theading {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-size: 62px;
+    font-family: 'Segoe UI', 'Segoe UI Variable', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+
+
+}
+
+.hero-para {
+    font-size: 32px;
+    font-family: 'Segoe UI', 'Segoe UI Variable', 'Helvetica Neue', Arial, sans-serif;
+    margin-top: 6px;
+    margin-bottom: 10px;
+
+}
+
+.hero-tpreorder {
+    border: 1px solid transparent;
+    padding: 5px 20px 6px 20px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    color: #054b16;
+    background-color: #9bf00b;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    width: 140px;
+}
+
+.hero-tpreorder:hover {
+    font-size: 16px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    text-decoration: underline;
+}
+
+.icon-bar {
+    height: 160px;
+    /* border: 1px solid violet; */
+
+}
+
+.icons-list {
+    padding-left: 74px;
+    padding-right: 74px;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.icons {
+    margin: 0px 53px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.icons img {
+    width: 72px;
+    height: 56px;
+    /* display: flex; */
+    /* justify-items: center; */
+}
+
+.icons p {
+    font-size: 15px;
+    color: #107c10;
+    font-weight: bold;
+    /* text-align: center; */
+}
+
+.icon-underline {
+    border-bottom: 2px solid transparent;
+}
+
+.icon-underline:hover {
+    border-bottom: 2px solid #107c10;
+}
+
+
+.container {
+    display: flex;
+}
+
+.item-row {
+    /* border: 1px solid red; */
+    background-color: #054b16;
+    width: 99.6%;
+    height: 800px;
+    margin: 3px;
+}
+
+.item-row img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.col {
+    /* border: 1px solid red; */
+    width: 50%;
+    height: auto;
+    margin: 2px;
+}
+
+.item-small {
+    width: 100%;
+    height: 400px;
+    background-color: green;
+    margin-bottom: 4px;
+    display: flex;
+
+}
+
+.item-big {
+    width: 100%;
+    height: 800px;
+    background-color: yellow;
+    margin-bottom: 4px;
+    position: relative;
+
+}
+
+.text-image {
+    position: absolute;
+    top: 80%;
+    left: 42px;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 500px;
+}
+
+.text {
+    width: 650px;
+    height: 300px;
+   
+}
+
+.f-text{
+    border: 1px solid transparent;
+    background-color: #ffd800;
+    color: black;
+    font-size: 13px;
+    letter-spacing: .07em;
+    padding: 5px 7px 5px 7px;
+    font-weight: bolder;
+    width: 250px;
+}
+
+.f-heading{
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-size: 50px;
+    font-family: 'Segoe UI', 'Segoe UI Variable', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+}
+
+.f-para{
+    font-size: 20px;
+    font-family: 'Segoe UI', 'Segoe UI Variable', 'Helvetica Neue', Arial, sans-serif;
+    padding-top: 24px;
+    margin-bottom: 10px;
+}
+
+
+.f-link {
+    display: flex;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    color: white;
+    
+    margin-top: 25px;
+    margin-bottom: 25px;
+    width: 140px;
+}
+
+.f-link:hover {
+    color: rgb(115,240,11);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    text-decoration: underline;
+}
+.item-big img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.item-col {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.item-col img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+
+}
+
+.sbox-text {
+    display: flex;
+    flex-direction: column;
+}
+.sbox-text{
+    margin-left: 46px;
+    margin-right: 46px;
+    justify-items: flex-start;
+    color: white;
+}
+
+.sbox-text p{
+    font-size: 20px;
+}
+
+.sbox-link {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    color: white;
+    margin-left: 0px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    /* width: 140px; */
+}
+.sbox-link:hover {
+    color: rgb(115,240,11);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    text-decoration: underline;
+}
